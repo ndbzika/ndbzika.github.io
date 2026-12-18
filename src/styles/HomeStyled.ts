@@ -101,6 +101,7 @@ export const Portrait = styled.figure`
 
   img {
     border: 2px solid ${({ theme }) => theme.colors.text};
+    height: auto;
     width: 100%;
   }
 
