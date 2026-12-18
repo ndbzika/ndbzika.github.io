@@ -268,15 +268,15 @@
   resolved "https://registry.yarnpkg.com/@floating-ui/utils/-/utils-0.1.6.tgz#22958c042e10b67463997bd6ea7115fe28cbcaf9"
   integrity sha512-OfX7E2oUDYxtBvsuS4e/jSn4Q9Qb6DzgeYtsAdkPZ47znpoNsMgZw0+tVijiv3uGNR6dgNlty6r9rzIzHjtd/A==
 
-"@fontsource/raleway@^5.0.19":
-  version "5.0.19"
-  resolved "https://registry.yarnpkg.com/@fontsource/raleway/-/raleway-5.0.19.tgz#efefc830d7b76eec537ef4cd547bb730c38584a5"
-  integrity sha512-S4fAg/Kmvkw5g6Z2eoxGijeYcopsfQIla+iXbOYZsIUaFHcS49l/qBNO3MWZ8iJ+PCFulz9juv2OjPPvMW43oA==
+"@fontsource/jura@^5.0.17":
+  version "5.3.1"
+  resolved "https://registry.yarnpkg.com/@fontsource/jura/-/jura-5.3.1.tgz#79d679b5f1e67e63bf8c15a6e9cb1c980c2b522c"
+  integrity sha512-RMQ9IA5r9DPQG+vYQuMxlCnd5Z9ugtrHnoMkC0rxPl7klQiQw1Ralfrz+dvnkcWH87rtmbI/2MOgX5dN8vMSmA==
 
-"@fontsource/titillium-web@^5.0.20":
-  version "5.0.20"
-  resolved "https://registry.yarnpkg.com/@fontsource/titillium-web/-/titillium-web-5.0.20.tgz#e82721529597376d0a614bc5541559bb711f3d73"
-  integrity sha512-j1Yy1A4nN/4tQmyiR/vvKWEWr0X8gsM49Fu0WbhGP8eshusR7vT0TK0V19BNNq7ObBDzO1JPtCYz3UszdjfsvQ==
+"@fontsource/rubik@^5.0.17":
+  version "5.3.1"
+  resolved "https://registry.yarnpkg.com/@fontsource/rubik/-/rubik-5.3.1.tgz#4fbfe76dfb448bcab6808b657e7a584cc856a2e7"
+  integrity sha512-QU6umDA1tqXYF9ryLhGa7VzA2BIV6fsALfEICmj4B89N+x4cT9utW07gm1JE0raPl3FqPfbnrXoLUGEKNaiksA==
 
 "@gsap/react@^2.1.1":
   version "2.1.1"
