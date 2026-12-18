@@ -1,109 +1,43 @@
 "use client";
 
-/* eslint-disable react/jsx-no-comment-textnodes */
-import Link from "next/link";
+import { recommendations } from "@/data/portfolio";
 import {
   AnchorLink,
+  Brand,
   Container,
-  Dash,
-  Github,
-  IconButton,
-  Linkedin,
+  Inner,
   Links,
-  HamgurberIcon,
-  CloseIcon,
-  SocialLinks,
-  SidebarWrapper,
-  StyledMenu,
+  ResumeLink,
+  ResponsiveHeader,
+  SkipLink,
 } from "./styled";
-import { useMediaQuery } from "@mui/material";
-import { useState } from "react";
-
-import gsap from "gsap";
 
 export const Header = () => {
-  const matches = useMediaQuery("(max-width: 768px)");
-  const [isMenuOpen, setIsMenuOpen] = useState(false);
-
-  const handleShowSideMenu = (e: any) => {
-    e.preventDefault();
-    gsap.to(e.currentTarget, { rotation: "+=360", duration: 0.5 });
-    setIsMenuOpen(!isMenuOpen);
-  };
-
-  const handleGoToSection = (e: any) => {
-    setIsMenuOpen(false);
-  };
-
-  return !matches ? (
-    <Container>
-      <Links>
-        <AnchorLink href="/#home">
-          <Dash>//</Dash>Home
-        </AnchorLink>
-        <AnchorLink href="/#about">
-          <Dash>//</Dash>About
-        </AnchorLink>
-        <AnchorLink href="/#passion">
-          <Dash>//</Dash>Passion
-        </AnchorLink>
-        <AnchorLink href="/projects">
-          <Dash>//</Dash>Projects
-        </AnchorLink>
-      </Links>
-      <SocialLinks>
-        <Link href="https://www.github.com/ndbzika" target="_blank">
-          <Github size={32} />
-        </Link>
-        <Link
-          href="https://www.linkedin.com/in/flaviohenriquedev"
-          target="_blank"
-        >
-          <Linkedin size={32} />
-        </Link>
-      </SocialLinks>
-    </Container>
-  ) : (
-    <Container>
-      <IconButton onClick={(e) => handleShowSideMenu(e)}>
-        {isMenuOpen ? <CloseIcon /> : <HamgurberIcon />}
-      </IconButton>
-      <p>
-        {"<"}flaviohenriquedev{" />"}
-      </p>
-      <SidebarWrapper isOpen={isMenuOpen}>
-        {isMenuOpen && (
-          <StyledMenu>
-            <AnchorLink href="/#home" onClick={handleGoToSection}>
-              <Dash>//</Dash>Home
-            </AnchorLink>
-
-            <AnchorLink href="/#about" onClick={handleGoToSection}>
-              <Dash>//</Dash>About
-            </AnchorLink>
-
-            <AnchorLink href="/#passion" onClick={handleGoToSection}>
-              <Dash>//</Dash>Passion
-            </AnchorLink>
-
-            <AnchorLink href="/projects" onClick={handleGoToSection}>
-              <Dash>//</Dash>Projects
-            </AnchorLink>
-
-            <SocialLinks>
-              <Link href="https://www.github.com/ndbzika" target="_blank">
-                <Github size={32} />
-              </Link>
-              <Link
-                href="https://www.linkedin.com/in/flaviohenriquedev"
-                target="_blank"
-              >
-                <Linkedin size={32} />
-              </Link>
-            </SocialLinks>
-          </StyledMenu>
-        )}
-      </SidebarWrapper>
-    </Container>
+  return (
+    <ResponsiveHeader>
+      <SkipLink href="#main-content">Skip to content</SkipLink>
+      <Container>
+        <Inner>
+          <Brand href="#home" aria-label="Flávio Henrique, back to the top">
+            Flávio Henrique
+          </Brand>
+          <Links aria-label="Main navigation">
+            <AnchorLink href="#about">About</AnchorLink>
+            <AnchorLink href="#experience">Experience</AnchorLink>
+            <AnchorLink href="#projects">Projects</AnchorLink>
+            {recommendations.length > 0 && (
+              <AnchorLink href="#recommendations">Recommendations</AnchorLink>
+            )}
+            <AnchorLink href="#contact">Contact</AnchorLink>
+            <ResumeLink
+              href="/Profile-4.pdf"
+              download="Flavio-Henrique-Resume.pdf"
+            >
+              Résumé
+            </ResumeLink>
+          </Links>
+        </Inner>
+      </Container>
+    </ResponsiveHeader>
   );
 };
