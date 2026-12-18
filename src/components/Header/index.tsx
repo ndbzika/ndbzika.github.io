@@ -1,4 +1,4 @@
-"use client";
+'use client'
 
 import { recommendations } from "@/data/portfolio";
 import {
