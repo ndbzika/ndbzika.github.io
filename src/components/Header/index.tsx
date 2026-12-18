@@ -1,32 +1,43 @@
 'use client'
 
-import Image from 'next/image';
-import Link from 'next/link';
-import { SiGithub, SiGmail, SiLinkedin } from "react-icons/si";
-import { HeaderContainer, HeaderList } from './styled';
+import { recommendations } from "@/data/portfolio";
+import {
+  AnchorLink,
+  Brand,
+  Container,
+  Inner,
+  Links,
+  ResumeLink,
+  ResponsiveHeader,
+  SkipLink,
+} from "./styled";
 
 export const Header = () => {
   return (
-    <HeaderContainer>
-      <Image src="/logo.svg" alt="Logo" width={100} height={100} />
-
-      <HeaderList>
-        <li>
-          <Link href='mailto:flaviohenriquefc@gmail.com'>
-            <SiGmail size='36px' />
-          </Link>
-        </li>
-        <li>
-          <Link href='https://www.linkedin.com/in/flaviohenriquedev/' target='_blank'>
-            <SiLinkedin size='36px' />
-          </Link>
-        </li>
-        <li>
-          <Link href='https://github.com/ndbzika' target='_blank'>
-            <SiGithub size='36px' />
-          </Link>
-        </li>
-      </HeaderList>
-    </HeaderContainer>
+    <ResponsiveHeader>
+      <SkipLink href="#main-content">Skip to content</SkipLink>
+      <Container>
+        <Inner>
+          <Brand href="#home" aria-label="Flávio Henrique, back to the top">
+            Flávio Henrique
+          </Brand>
+          <Links aria-label="Main navigation">
+            <AnchorLink href="#about">About</AnchorLink>
+            <AnchorLink href="#experience">Experience</AnchorLink>
+            <AnchorLink href="#projects">Projects</AnchorLink>
+            {recommendations.length > 0 && (
+              <AnchorLink href="#recommendations">Recommendations</AnchorLink>
+            )}
+            <AnchorLink href="#contact">Contact</AnchorLink>
+            <ResumeLink
+              href="/Profile-4.pdf"
+              download="Flavio-Henrique-Resume.pdf"
+            >
+              Résumé
+            </ResumeLink>
+          </Links>
+        </Inner>
+      </Container>
+    </ResponsiveHeader>
   );
 };

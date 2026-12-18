@@ -1,9 +1,9 @@
-import '@fontsource/raleway';
-import '@fontsource/titillium-web';
+import "@fontsource/jura";
+import "@fontsource/rubik";
 
 const fonts = {
-  raleway: "'Raleway', sans-serif",
-  titilliumWeb: "'Titillium Web', sans-serif",
+  jura: "'Jura', sans-serif",
+  rubik: "'Rubik', sans-serif",
 };
 
 export default fonts;
